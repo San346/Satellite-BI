@@ -1,0 +1,27 @@
+# Python environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+client_secrets.json
+**/client_secrets.json
+
+# Large satellite data
+*.tif
+*.tiff
+ndvi_images/
+ndvi_tiles/
+scripts/ndvi_images/
+
+# System files
+.DS_Store
+Thumbs.db
